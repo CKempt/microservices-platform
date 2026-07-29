@@ -6,7 +6,7 @@ output "vpc_id" {
 
 output "public_subnet_ids" {
   description = "IDs of public subnets"
-  value       = [
+  value = [
     for subnet in aws_subnet.public : subnet.id
   ]
 }
@@ -14,7 +14,7 @@ output "public_subnet_ids" {
 
 output "private_subnet_ids" {
   description = "IDs of private subnets"
-  value       = [
+  value = [
     for subnet in aws_subnet.private : subnet.id
   ]
 }
@@ -22,7 +22,7 @@ output "private_subnet_ids" {
 
 output "nat_gateway_ids" {
   description = "IDs of NAT gateways"
-  value       = [
+  value = [
     for nat in aws_nat_gateway.this : nat.id
   ]
 }
