@@ -35,3 +35,25 @@ variable "private_subnets" {
     az   = string
   }))
 }
+
+variable "kubernetes_version" {
+  description = "EKS Kubernetes version"
+  type        = string
+}
+
+variable "node_instance_type" {
+  description = "EC2 instance type for worker nodes"
+  type        = string
+}
+
+variable "desired_node_count" {
+  type = number
+}
+
+variable "min_node_count" {
+  type = number
+}
+
+variable "max_node_count" {
+  type = number
+}

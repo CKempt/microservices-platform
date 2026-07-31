@@ -30,3 +30,11 @@ private_subnets = {
     az   = "ap-south-1b"
   }
 }
+
+kubernetes_version = "1.33"
+
+node_instance_type = "t3.medium"
+
+desired_node_count = 2
+min_node_count     = 2
+max_node_count     = 4

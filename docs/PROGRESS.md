@@ -140,6 +140,31 @@ Building the Terraform VPC module.
 - ✅ Default Internet Route
 - ✅ Public Route Table Associations
 
+## Milestone 1 – Networking Foundation ✅
+
+Completed:
+- Terraform project structure
+- Remote backend (S3 + DynamoDB)
+- VPC
+- Public and Private Subnets
+- Internet Gateway
+- NAT Gateways
+- Route Tables
+- Terraform Modules
+- GitHub repository
+
+Next:
+- Security Groups
+- Application Load Balancer
+- IAM
+- EKS Cluster
+- Managed Node Groups
+- ECR
+- Helm
+- Argo CD
+- Microservices Deployment
+- Monitoring
+
 ## Next Step
 
 Private networking:
